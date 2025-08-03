@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "quill/dist/quill.core.css";
+@import "primeicons/primeicons.css";
+
+@layer base {
+  .p-button {
+    cursor: pointer;
+    padding: 0.25rem 1rem !important;
+    font-size: 0.75rem !important;
+    border-radius: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-weight: 500;
+  }
+
+  .p-button-icon {
+    font-size: 0.75rem !important;
+  }
+}
